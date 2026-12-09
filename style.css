@@ -1,0 +1,51 @@
+#pageOne{
+    margin-left:35% ;
+    margin-top: 100px;
+    padding-top: 50px;
+    height: 400px;
+    width: 500px;
+    background: #F8F0E3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+#name{
+    padding: 10px;
+    width: 350px;
+    border: 1px solid gray;
+    border-radius: 40px;
+    margin-top: 50px;
+   
+}
+
+#name:focus {
+  background-color: lightblue;
+  /* outline: none; */
+}
+
+#deleteBtn{
+    padding: 10px 60px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    background: red;
+    margin-top: 30px;
+    border-radius: 50px;
+     
+}
+
+ 
+#deleteBtn[disabled] {
+border: 1px solid #999999;
+background-color: #cccccc;
+color: #666666;
+}
+
+#delMsg{
+    margin-top: 40px;
+    font-weight: bold;
+    font-size: 20px;
+    color: red;
+}
